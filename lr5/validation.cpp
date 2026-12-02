@@ -23,7 +23,7 @@ int readInt() {
     char extra;
 
     while (true) {
-        if (!getline(std::cin, input)) {
+        if (!getline(cin, input)) {
             throw runtime_error("Ввод завершен");
         }
         istringstream stream(input);

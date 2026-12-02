@@ -61,14 +61,14 @@ int main() {
                     break;
 
                 case 0:
-                    std::cout << "Завершение программы.\n";
+                    cout << "Завершение программы.\n";
                     break;
             }
 
         } while (choice != 0);
 
     } catch (const std::runtime_error& error) {
-        std::cout << '\n' << error.what() << '\n';
+        cout << '\n' << error.what() << '\n';
     }
 
     return 0;
